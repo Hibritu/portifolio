@@ -124,14 +124,13 @@ export default function WhatIDo() {
               <h4 className="text-sm font-semibold text-white">Projects</h4>
               <ul className="mt-1 text-sm text-gray-300 space-y-1 list-disc list-inside">
                 <li>
-                  <a href="https://github.com/Hibritu/rentApp-with-nodejs-and-express-" className="hover:text-green-400 inline-flex items-center gap-2">
-                    Rental asset system app
-                  </a>
+                 <h2> Rental asset system app</h2>
+                 
                 </li>
                 <li>
-                  <a href="https://github.com/Hibritu/New-app-with-flutter" className="hover:text-green-400 inline-flex items-center gap-2">
-                    News app
-                  </a>
+                  <h2>
+                    News app</h2>
+                  
                 </li>
               </ul>
             </div>
