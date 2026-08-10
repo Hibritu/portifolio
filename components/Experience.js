@@ -21,7 +21,7 @@ export default function Experience() {
               <h3 className="text-xl font-semibold">
                 Experience – <span className="text-gray-300">Ewneet Comnication p.l.c  </span>
               </h3>
-              <p className="text-sm text-gray-400 mb-1">February 2024 – july 2024</p>
+              <p className="text-sm text-gray-400 mb-1">February 2025 – july 2025</p>
               <p className="text-gray-300">
                 Built responsive mobile and web apps using <span className="font-medium text-white">next.js</span> and{' '}
                 <span className="font-medium text-white">Laravel</span>. Gained hands-on experience in full-stack development and agile workflows.
@@ -34,7 +34,7 @@ export default function Experience() {
               <h3 className="text-xl font-semibold">
                 Experience – <span className="text-gray-300">INSA  </span>
               </h3>
-              <p className="text-sm text-gray-400 mb-1">February 2024 – june 2024</p>
+              <p className="text-sm text-gray-400 mb-1">February 2025 – june 2025</p>
               <p className="text-gray-300">
                 Built responsive mobile and web apps using <span className="font-medium text-white">Flutter</span> and{' '}
                 <span className="font-medium text-white">express</span>. Gained hands-on experience in full-stack development and agile workflows.
@@ -48,7 +48,7 @@ export default function Experience() {
       Cyber Talent Training – <span className="text-gray-300">INSA (Information Network Security Administration)</span>
     </h3>
     <p className="text-sm text-gray-400 mb-1">
-      August 2024
+      August 2025
     </p>
     <p className="text-gray-300">
       Successfully progressed to the <span className="font-medium text-white">4th round</span> of the INSA Cyber Talent Training Program. Strengthened my skills in cybersecurity fundamentals, secure software development, networking, Linux, problem-solving, teamwork, and practical programming through hands-on training and technical assessments.
