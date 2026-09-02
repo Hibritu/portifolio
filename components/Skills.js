@@ -2,10 +2,12 @@
 
 import { SiLaravel, SiNodedotjs, SiExpress, SiFlutter, SiNextdotjs } from "react-icons/si";
 import { useState, useEffect } from "react";
+import SectionHeader from "./SectionHeader";
+import AnimatedReveal from "./AnimatedReveal";
 
 export default function Skills() {
-  const radius = 120; // px
-  const size = 320; // container size
+  const radius = 130;
+  const size = 340;
   const skills = [
     { name: "Laravel", Icon: SiLaravel },
     { name: "Node.js", Icon: SiNodedotjs },
@@ -15,10 +17,10 @@ export default function Skills() {
   ];
 
   const colorClass = {
-    "Laravel": "text-[#FF2D20]",
+    Laravel: "text-[#FF2D20]",
     "Node.js": "text-[#5FA04E]",
-    "Express": "text-white",
-    "Flutter": "text-[#54C5F8]",
+    Express: "text-white",
+    Flutter: "text-[#54C5F8]",
     "Next.js": "text-white",
   };
 
@@ -29,46 +31,58 @@ export default function Skills() {
   }, []);
 
   return (
-    <section className={`w-full py-6 bg-[#111111] text-white flex flex-col items-center`}>
-      <h2 className="text-xl sm:text-4xl font-extrabold text-center">
-        Skills
-      </h2>
-     
-      <div className="mt-10 relative flex items-center justify-center"
-           style={{ width: size, height: size }}>
-        {/* Rotating ring */}
-        <div
-          className={`absolute inset-0 rounded-full border border-green-500/30 ${startAnimation ? 'animate-spin-slow' : ''}`}
-          aria-hidden
+    <section className="w-full py-20 px-4 sm:px-16 flex flex-col items-center">
+      <div className="w-full max-w-4xl">
+        <SectionHeader
+          title="Skills"
+          subtitle="Technologies I use to build reliable, scalable applications."
+          accentWidth="w-[30%]"
         />
-
-        {/* Icons arranged in a circle */}
-        {skills.map((s, idx) => {
-          const angle = (360 / skills.length) * idx;
-          const transform = `rotate(${angle}deg) translate(${radius}px) rotate(-${angle}deg)`;
-          return (
-            <div
-              key={s.name}
-              className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 text-center"
-              style={{ transform }}
-            >
-              <div className="flex flex-col items-center gap-2">
-                <s.Icon
-                  className={`drop-shadow-[0_0_8px_rgba(16,185,129,0.35)] ${colorClass[s.name]}`}
-                  size={40}
-                  aria-label={s.name}
-                  title={s.name}
-                  suppressHydrationWarning
-                />
-                <span className="text-xs text-gray-300">{s.name}</span>
-              </div>
-            </div>
-          );
-        })}
-
-        {/* Center dot */}
-        <div className="w-3 h-3 rounded-full bg-green-400/80 animate-spin-slow" />
       </div>
+
+      <AnimatedReveal className="mt-14">
+        <div
+          className="relative flex items-center justify-center"
+          style={{ width: size, height: size }}
+        >
+          <div
+            className={`absolute inset-0 rounded-full border border-emerald-500/20 ${
+              startAnimation ? "animate-spin-slow" : ""
+            }`}
+            aria-hidden
+          />
+          <div
+            className="absolute inset-4 rounded-full border border-dashed border-emerald-400/10"
+            aria-hidden
+          />
+          <div className="absolute inset-0 rounded-full bg-emerald-400/5 blur-2xl" aria-hidden />
+
+          {skills.map((s, idx) => {
+            const angle = (360 / skills.length) * idx;
+            const transform = `rotate(${angle}deg) translate(${radius}px) rotate(-${angle}deg)`;
+            return (
+              <div
+                key={s.name}
+                className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2"
+                style={{ transform }}
+              >
+                <div className="flex flex-col items-center gap-2 p-3 rounded-2xl glass-card hover:scale-110 transition-transform duration-300">
+                  <s.Icon
+                    className={`drop-shadow-[0_0_12px_rgba(16,185,129,0.4)] ${colorClass[s.name]}`}
+                    size={36}
+                    aria-label={s.name}
+                    title={s.name}
+                    suppressHydrationWarning
+                  />
+                  <span className="text-xs text-gray-300 font-medium">{s.name}</span>
+                </div>
+              </div>
+            );
+          })}
+
+          <div className="w-4 h-4 rounded-full bg-emerald-400 shadow-[0_0_20px_rgba(52,211,153,0.6)] animate-pulse" />
+        </div>
+      </AnimatedReveal>
     </section>
   );
 }

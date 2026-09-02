@@ -3,76 +3,89 @@
 import Navbar from "../components/Navbar";
 import HeroSection from "../components/HeroSection";
 import WhatIDo from "../components/WhatIDo";
-import Education from '../components/Education';
-import Experience from '../components/Experience';
-import Certificates from '../components/Certificates';
-import Contact from '../components/Contact';
-import Skills from '../components/Skills';
+import Education from "../components/Education";
+import Experience from "../components/Experience";
+import Certificates from "../components/Certificates";
+import Contact from "../components/Contact";
+import Skills from "../components/Skills";
 
 export default function Home() {
   return (
-    <div
-      className="w-screen h-full overflow-y-scroll bg-gray-900 bg-no-repeat bg-cover"
-      style={{
-        backgroundImage:
-          "url('https://images.unsplash.com/photo-1620121692029-d088224ddc74?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0NzEyNjZ8MHwxfHNlYXJjaHwxNXx8Z3JhcGhpY3MlMjBiYWNrZ3JvdW5kfGVufDB8MHx8fDE3MzUyODE0NTB8MA&ixlib=rb-4.0.3&q=80&w=1080')",
-      }}
-    >
-      <div className="xl:w-[70%] lg:w-[80%] md:w-[90%] mx-auto relative md:px-0 px-4 md:my-10 bg-[#111111] rounded-xl overflow-hidden">
-        <Navbar />
-        <div className="w-full h-full flex flex-col items-center">
-          <HeroSection />
-          {/* Main sections rendered on the home page */}
-          <main className="w-full">
-            <WhatIDo />
-            <Skills />
-            <Education />
-            <Experience />
-            <Certificates />
-            <Contact />
-          </main>
-            
-       
-          {/* Footer */}
-          <footer className="w-full mt-12 border-t border-gray-800 py-8 bg-[#0f0f0f]">
-            <div className="max-w-5xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
-              <p className="text-gray-400 text-sm"> 2025 Hibritu Diresss. All rights reserved.</p>
-              <div className="flex items-center gap-5">
-                <a
-                  href="https://github.com/Hibritu"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-gray-300 hover:text-green-400 transition-colors text-sm"
-                >
-                  GitHub
-                </a>
-                <a
-                  href="https://www.linkedin.com/in/hibritu-diress-5b5656307/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-gray-300 hover:text-green-400 transition-colors text-sm"
-                >
-                  LinkedIn
-                </a>
-                <a
-                  href="tel:+251966220058"
-                  className="text-gray-300 hover:text-green-400 transition-colors text-sm"
-                  aria-label="Phone"
-                  title="Call me"
-                >
-                  tel:+251966220058
-                </a>
-                <a
-                  href="mailto:diresshibritu@gmail.com"
-                  className="text-gray-300 hover:text-green-400 transition-colors text-sm"
-                  aria-label="Email"
-                  title="Email me"
-                >
-                  diresshibritu@gmail.com
-                </a>
+    <div className="relative min-h-screen w-full overflow-x-hidden bg-[#080808]">
+      <div className="pointer-events-none fixed inset-0 bg-mesh" />
+      <div className="pointer-events-none fixed inset-0 bg-grid opacity-20" />
+      <div className="pointer-events-none fixed top-0 left-1/4 w-96 h-96 bg-emerald-500/10 blur-[100px] rounded-full" />
+      <div className="pointer-events-none fixed bottom-1/4 right-1/4 w-80 h-80 bg-cyan-500/8 blur-[100px] rounded-full" />
+
+      <div className="relative z-10 xl:w-[99%] lg:w-[100%] md:w-[92%] mx-auto md:px-0 px-3 md:my-8 my-4">
+        <div className="relative rounded-2xl overflow-hidden border border-white/[0.06] shadow-2xl shadow-black/50 bg-[#0c0c0c]/90 backdrop-blur-sm">
+          <div className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-emerald-400/40 to-transparent" />
+          <div className="pointer-events-none fixed inset-0 bg-mesh" />
+      <div className="pointer-events-none fixed inset-0 bg-grid opacity-20" />
+      <div className="pointer-events-none fixed top-0 left-1/4 w-96 h-96 bg-emerald-500/10 blur-[100px] rounded-full" />
+      <div className="pointer-events-none fixed bottom-1/4 right-1/4 w-80 h-80 bg-cyan-500/8 blur-[100px] rounded-full" />
+
+          <Navbar />
+
+          <div className="w-full flex flex-col items-center">
+            <HeroSection />
+
+            <main className="w-full">
+              <WhatIDo />
+              <div className="section-divider mx-8 sm:mx-16" />
+              <Skills />
+              <div className="section-divider mx-8 sm:mx-16" />
+              <Education />
+              <div className="section-divider mx-8 sm:mx-16" />
+              <Experience />
+              <div className="section-divider mx-8 sm:mx-16" />
+              <Certificates />
+              <div className="section-divider mx-8 sm:mx-16" />
+              <Contact />
+            </main>
+
+            <footer className="w-full mt-4 border-t border-white/[0.06] py-10 bg-[#0a0a0a]/80">
+              <div className="max-w-5xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-6">
+                <p className="text-gray-500 text-sm">
+                  2025 Hibritu Diresss. All rights reserved.
+                </p>
+                <div className="flex flex-wrap items-center justify-center gap-6">
+                  <a
+                    href="https://github.com/Hibritu"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-gray-400 hover:text-emerald-400 transition-colors duration-300 text-sm font-medium"
+                  >
+                    GitHub
+                  </a>
+                  <a
+                    href="https://www.linkedin.com/in/hibritu-diress-5b5656307/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-gray-400 hover:text-emerald-400 transition-colors duration-300 text-sm font-medium"
+                  >
+                    LinkedIn
+                  </a>
+                  <a
+                    href="tel:+251966220058"
+                    className="text-gray-400 hover:text-emerald-400 transition-colors duration-300 text-sm"
+                    aria-label="Phone"
+                    title="Call me"
+                  >
+                    tel:+251966220058
+                  </a>
+                  <a
+                    href="mailto:diresshibritu@gmail.com"
+                    className="text-gray-400 hover:text-emerald-400 transition-colors duration-300 text-sm"
+                    aria-label="Email"
+                    title="Email me"
+                  >
+                    diresshibritu@gmail.com
+                  </a>
+                </div>
               </div>
-            </div>
-          </footer>
+            </footer>
+          </div>
         </div>
       </div>
     </div>

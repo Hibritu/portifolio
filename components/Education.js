@@ -1,28 +1,31 @@
-'use client';
+"use client";
 
-import React from 'react';
-
+import SectionHeader from "./SectionHeader";
+import AnimatedReveal from "./AnimatedReveal";
 
 export default function Education() {
   return (
-    <section className="md:pt-28 pt-10 md:px-24 px-4 bg-[#111111]  min-h-[90vh]" id="education">
-      <div className="w-fit">
-        <h2 className="text-2xl font-bold text-white pb-2">Education</h2>
-        <div className="rounded-t-full border-[1px] border-gray-500 overflow-hidden">
-          <hr className="border-[3px] border-green-400 w-[60%]" />
-        </div>
-      </div>
+    <section className="md:pt-24 pt-16 md:px-16 px-4 pb-20 min-h-[60vh]" id="education">
+      <SectionHeader
+        title="Education"
+        subtitle="Academic foundation in software engineering."
+        accentWidth="w-[40%]"
+      />
 
-      <ul className="space-y-6 mt-8">
-        <li className="flex gap-4 items-start">
-         
-          <div className="text-white">
-            <h3 className="text-lg font-semibold">B.Sc. in Software Engineering</h3>
-            <p className="text-sm text-gray-400">Bahir Dar University (2021–2026)</p>
-             <p className="text-sm text-gray-400">Graduated: 2026</p>
+      <AnimatedReveal delay={150}>
+        <div className="mt-12 relative pl-8 border-l-2 border-emerald-400/30">
+          <div className="absolute -left-[9px] top-2 w-4 h-4 rounded-full bg-emerald-400 border-4 border-[#0c0c0c] shadow-[0_0_12px_rgba(52,211,153,0.5)]" />
+
+          <div className="glass-card rounded-2xl p-6 sm:p-8 hover:-translate-y-1 transition-transform duration-300">
+            <h3 className="text-xl font-semibold text-white">
+              B.Sc. in Software Engineering
+            </h3>
+            <p className="text-emerald-400/90 font-medium mt-1">Bahir Dar University</p>
+            <p className="text-sm text-gray-400 mt-2">2021–2026</p>
+            <p className="text-sm text-gray-500 mt-1">Graduated: 2026</p>
           </div>
-        </li>
-      </ul>
+        </div>
+      </AnimatedReveal>
     </section>
   );
 }

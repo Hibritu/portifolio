@@ -1,5 +1,6 @@
 import Skills from "@/components/Skills";
-import BackButton from '@/components/BackButton';
+import BackButton from "@/components/BackButton";
+import PageShell from "@/components/PageShell";
 
 export const metadata = {
   title: "Skills | Hibritu Diresss",
@@ -8,11 +9,9 @@ export const metadata = {
 
 export default function SkillsPage() {
   return (
-    <main className="min-h-screen bg-[#111111]">
-      <div className="container mx-auto px-6 sm:px-10">
-        <BackButton />
-        <Skills />
-      </div>
-    </main>
+    <PageShell>
+      <BackButton />
+      <Skills />
+    </PageShell>
   );
 }

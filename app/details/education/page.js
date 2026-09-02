@@ -1,12 +1,12 @@
-import React from 'react';
-import Education from '../../../components/Education';
-import BackButton from '../../../components/BackButton';
+import Education from "../../../components/Education";
+import BackButton from "../../../components/BackButton";
+import PageShell from "../../../components/PageShell";
 
 export default function EducationPage() {
   return (
-    <div className="min-h-screen bg-gray-900 text-white p-6">
+    <PageShell>
       <BackButton />
       <Education />
-    </div>
+    </PageShell>
   );
 }

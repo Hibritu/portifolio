@@ -1,12 +1,12 @@
-import React from 'react';
-import Experience from '../../../components/Experience';
-import BackButton from '../../../components/BackButton';
+import Experience from "../../../components/Experience";
+import BackButton from "../../../components/BackButton";
+import PageShell from "../../../components/PageShell";
 
 export default function ExperiencePage() {
   return (
-    <div className="min-h-screen bg-gray-900 text-white p-6">
+    <PageShell>
       <BackButton />
       <Experience />
-    </div>
+    </PageShell>
   );
 }

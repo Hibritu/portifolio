@@ -1,14 +1,14 @@
-'use client';
+"use client";
 
-import React from 'react';
-import Contact from '../../../components/Contact';
-import BackButton from '../../../components/BackButton';
+import Contact from "../../../components/Contact";
+import BackButton from "../../../components/BackButton";
+import PageShell from "../../../components/PageShell";
 
 export default function ContactPage() {
   return (
-    <div className="min-h-screen bg-gray-900 text-white p-6">
+    <PageShell>
       <BackButton />
       <Contact />
-    </div>
+    </PageShell>
   );
 }
