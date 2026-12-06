@@ -8,7 +8,7 @@ const experiences = [
   {
     company: "Wiizgood Trading PLC",
     title: "Hybrid Fullstack Developer",
-    period: "December 2026 – Present",
+    period: "Septemper 2026 – Present",
     description: (
       <>
         Working as a hybrid fullstack developer, building and maintaining web applications using{" "}

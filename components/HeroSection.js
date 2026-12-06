@@ -106,7 +106,7 @@ export default function HeroSection() {
           <div className="pointer-events-none absolute -inset-1 rounded-[3rem] border border-emerald-400/10 [mask-image:radial-gradient(circle,transparent_60%,black)] animate-[spin_25s_linear_infinite]" />
           <Image
             className="relative z-10 w-full h-auto rounded-[2.5rem] sm:rounded-br-[5rem] sm:rounded-tl-[5rem] border border-emerald-400/30 shadow-2xl shadow-emerald-900/20 transition-transform duration-500 ease-out group-hover:scale-[1.03] animate-float"
-            src="/images/hibr.png"
+            src="/images/hibr.JPG"
             alt="Hibritu Diresss"
             width={400}
             height={400}
