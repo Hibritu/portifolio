@@ -1,6 +1,7 @@
 'use client';
 
 import React from 'react';
+import Image from 'next/image';
 
 export default function Certificates() {
   return (
@@ -16,11 +17,12 @@ export default function Certificates() {
         <div className="text-white text-center">
               <h3 className="text-lg font-semibold mb-2">Front end developer libraries</h3>
          
-         <img
+         <Image
   src="/images/fcc.jpg"
-
   alt="Flutter App Development Certificate"
-  className="w-100 rounded shadow-lg mx-auto" // sets fixed width
+  width={400}
+  height={300}
+  className="w-100 rounded shadow-lg mx-auto"
 />
 
         </div>
@@ -28,18 +30,22 @@ export default function Certificates() {
         <div className="text-white text-center">
           <h3 className="text-lg font-semibold mb-2">mobile app development</h3>
          
-          <img
+          <Image
             src="/images/cer.png"
             alt="Cybersecurity Fundamentals Certificate"
+            width={400}
+            height={300}
             className="w-100  rounded shadow-lg mx-auto"
           />
         </div>
          <div className="text-white text-center">
           <h3 className="text-lg font-semibold mb-2">Software Testing</h3>
          
-          <img
+          <Image
             src="/images/reco.png"
             alt="software testing Certificate"
+            width={400}
+            height={300}
             className="w-100  rounded shadow-lg mx-auto"
           />
         </div>
@@ -47,9 +53,11 @@ export default function Certificates() {
           <h3 className ="text-lg font-semibold mb-2">Temporary degree ceriteficate  
 
           </h3>
-          <img
+          <Image
             src="/images/tempo.png"
             alt="Degree Certificate"
+            width={400}
+            height={300}
             className="w-100 rounded shadow-lg mx-auto"
           />
         </div>

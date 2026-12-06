@@ -1,13 +1,15 @@
 "use client";
 
+import dynamic from 'next/dynamic';
 import Navbar from "../components/Navbar";
 import HeroSection from "../components/HeroSection";
-import WhatIDo from "../components/WhatIDo";
-import Education from "../components/Education";
-import Experience from "../components/Experience";
-import Certificates from "../components/Certificates";
-import Contact from "../components/Contact";
-import Skills from "../components/Skills";
+
+const WhatIDo = dynamic(() => import("../components/WhatIDo"), { loading: () => <div className="h-20 animate-pulse bg-white/5" /> });
+const Education = dynamic(() => import("../components/Education"), { loading: () => <div className="h-20 animate-pulse bg-white/5" /> });
+const Experience = dynamic(() => import("../components/Experience"), { loading: () => <div className="h-20 animate-pulse bg-white/5" /> });
+const Certificates = dynamic(() => import("../components/Certificates"), { loading: () => <div className="h-20 animate-pulse bg-white/5" /> });
+const Contact = dynamic(() => import("../components/Contact"), { loading: () => <div className="h-20 animate-pulse bg-white/5" /> });
+const Skills = dynamic(() => import("../components/Skills"), { loading: () => <div className="h-20 animate-pulse bg-white/5" /> });
 
 export default function Home() {
   return (
@@ -20,10 +22,6 @@ export default function Home() {
       <div className="relative z-10 xl:w-[99%] lg:w-[100%] md:w-[92%] mx-auto md:px-0 px-3 md:my-8 my-4">
         <div className="relative rounded-2xl overflow-hidden border border-white/[0.06] shadow-2xl shadow-black/50 bg-[#0c0c0c]/90 backdrop-blur-sm">
           <div className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-emerald-400/40 to-transparent" />
-          <div className="pointer-events-none fixed inset-0 bg-mesh" />
-      <div className="pointer-events-none fixed inset-0 bg-grid opacity-20" />
-      <div className="pointer-events-none fixed top-0 left-1/4 w-96 h-96 bg-emerald-500/10 blur-[100px] rounded-full" />
-      <div className="pointer-events-none fixed bottom-1/4 right-1/4 w-80 h-80 bg-cyan-500/8 blur-[100px] rounded-full" />
 
           <Navbar />
 

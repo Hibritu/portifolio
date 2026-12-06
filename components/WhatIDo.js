@@ -7,6 +7,7 @@ import {
   FiExternalLink,
   FiGithub,
 } from "react-icons/fi";
+import Image from 'next/image';
 import SectionHeader from "./SectionHeader";
 import AnimatedReveal from "./AnimatedReveal";
 
@@ -46,9 +47,11 @@ function ProjectCard({ project, delay = 0 }) {
                   key={i}
                   className="snap-center snap-always shrink-0 w-64 h-56 flex items-center justify-center bg-black/30 rounded-xl border border-white/[0.06] p-3 hover:border-emerald-400/20 transition-colors"
                 >
-                  <img
+                  <Image
                     src={src}
                     alt={`${project.title} screen ${i + 1}`}
+                    width={256}
+                    height={224}
                     className="max-w-full max-h-full object-contain rounded-lg"
                   />
                 </div>

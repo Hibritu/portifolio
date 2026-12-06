@@ -2,6 +2,7 @@
 
 import { FaGithub, FaLinkedin } from "react-icons/fa";
 import { useEffect, useState } from "react";
+import Image from 'next/image';
 
 export default function HeroSection() {
   const roles = [
@@ -103,12 +104,13 @@ export default function HeroSection() {
           <div className="pointer-events-none absolute -inset-6 rounded-[3rem] blur-3xl bg-gradient-to-tr from-emerald-400/30 via-emerald-300/10 to-transparent opacity-70 group-hover:opacity-100 transition-opacity duration-500" />
           <div className="pointer-events-none absolute -inset-3 rounded-[3rem] border border-emerald-400/20 animate-pulse-glow" />
           <div className="pointer-events-none absolute -inset-1 rounded-[3rem] border border-emerald-400/10 [mask-image:radial-gradient(circle,transparent_60%,black)] animate-[spin_25s_linear_infinite]" />
-          <img
+          <Image
             className="relative z-10 w-full h-auto rounded-[2.5rem] sm:rounded-br-[5rem] sm:rounded-tl-[5rem] border border-emerald-400/30 shadow-2xl shadow-emerald-900/20 transition-transform duration-500 ease-out group-hover:scale-[1.03] animate-float"
             src="/images/hibr.png"
             alt="Hibritu Diresss"
-            loading="eager"
-            decoding="async"
+            width={400}
+            height={400}
+            priority
           />
         </div>
       </div>
