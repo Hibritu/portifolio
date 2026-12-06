@@ -61,10 +61,10 @@ function ProjectCard({ project, delay = 0 }) {
           <div className="px-4 pb-4">
             <div className="rounded-xl overflow-hidden border border-white/[0.06] bg-black/40">
               <video
-                className="w-full max-h-72 object-contain bg-black"
+                className="w-full max-h-90 object-contain bg-black"
                 controls
                 playsInline
-                preload="metadata"
+                preload="auto"
                 aria-label={`${project.title} demo video`}
               >
                 <source src={project.media.src} type="video/mp4" />
