@@ -7,17 +7,22 @@ import AnimatedReveal from "./AnimatedReveal";
 const experiences = [
   {
     company: "Wiizgood Trading PLC",
-    title: "Hybrid Fullstack Developer",
-    period: "Septemper 2026 – Present",
+    title: "Hybrid Full Stack Developer",
+    period: "September 2026 – Present",
     description: (
       <>
-        Working as a hybrid fullstack developer, building and maintaining web applications using{" "}
-        <span className="font-medium text-white">Next.js</span>,{" "}
-        <span className="font-medium text-white">React</span>, and backend technologies.
-        Collaborating with cross-functional teams to deliver scalable solutions for trading operations.
+        Working on <span className="font-medium text-white">ERP system customization</span>,
+        developing and maintaining business workflows, and improving existing
+        applications using{" "}
+        <span className="font-medium text-white">Flutter</span>,{" "}
+        <span className="font-medium text-white">Laravel</span>, and backend
+        technologies. Contributing to the customization and maintenance of
+        three Flutter mobile applications and two Laravel Blade-based admin
+        applications to support trading operations.
       </>
     ),
   },
+];
   {
     company: "Ewneet Comnication p.l.c",
     period: "February 2025 – july 2025",
