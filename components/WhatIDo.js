@@ -191,9 +191,10 @@ export default function WhatIDo() {
       title: "Rental asset system app",
       category: "Mobile",
       icon: FiLayout,
+       media: { type: "video", src: "/videos/rentalassetapp.mp4" },
       links: [
         {
-          href: "https://github.com/Hibritu/rentApp-with-nodejs-and-express-",
+          href: "https://github.com/Hibritu/rental-_asset_withimage-_managment_system",
           label: "GitHub",
           external: true,
         },
