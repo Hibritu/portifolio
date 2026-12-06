@@ -22,7 +22,6 @@ const experiences = [
       </>
     ),
   },
-];
   {
     company: "Ewneet Comnication p.l.c",
     period: "February 2025 – july 2025",
